@@ -1,0 +1,77 @@
+{
+  "note": "Teaching subset of well-known advisories used when the machine has no OSV access. This is not a vulnerability database. Confirm current ranges at https://osv.dev before filing a report outside this course.",
+  "advisories": [
+    {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "id": "CVE-2021-23337",
+      "ghsa": "GHSA-35jh-r3h4-6jhm",
+      "severity": "high",
+      "fixed": "4.17.21",
+      "introduced": "0",
+      "summary": "Command injection in lodash _.template via template options. Versions before 4.17.21 are affected. Upgrade to 4.17.21 or later."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "id": "CVE-2020-8203",
+      "ghsa": "GHSA-p6mc-m468-83gw",
+      "severity": "high",
+      "fixed": "4.17.19",
+      "introduced": "3.7.0",
+      "summary": "Prototype pollution in lodash pick/set/setWith/update/zipObjectDeep. GitHub Advisory lists lodash before 4.17.19. NVD's write-up of zipObjectDeep says before 4.17.20. Upgrade to 4.17.21 or later so CVE-2021-23337 is covered too."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "id": "CVE-2021-44906",
+      "ghsa": "GHSA-xvch-5gv4-984h",
+      "severity": "critical",
+      "ranges": [
+        {"introduced": "1.0.0", "fixed": "1.2.6"},
+        {"introduced": "0", "fixed": "0.2.4"}
+      ],
+      "summary": "Prototype pollution in minimist setKey(). Affected: >=1.0.0 <1.2.6 and <0.2.4. GitHub Advisory rates it critical. Upgrade to 1.2.6 (or 0.2.4 on the 0.x line)."
+    },
+    {
+      "ecosystem": "npm",
+      "package": "axios",
+      "id": "CVE-2021-3749",
+      "ghsa": "GHSA-cph5-m8f7-6c5x",
+      "severity": "high",
+      "fixed": "0.21.2",
+      "introduced": "0",
+      "summary": "Regular-expression denial of service in axios before 0.21.2 (GitHub Advisory GHSA-cph5-m8f7-6c5x). Snyk recommends 0.21.3 or later. Prefer a current 1.x release."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pyyaml",
+      "id": "CVE-2020-14343",
+      "ghsa": "GHSA-8q59-q68h-6hv4",
+      "severity": "critical",
+      "fixed": "5.4",
+      "introduced": "0",
+      "summary": "Arbitrary code execution in PyYAML before 5.4 when untrusted YAML is loaded with full_load or FullLoader (incomplete fix for CVE-2020-1747). Upgrade to a current 6.x and call safe_load only."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "jinja2",
+      "id": "CVE-2020-28493",
+      "ghsa": "GHSA-g3rq-g295-4j3m",
+      "severity": "medium",
+      "fixed": "2.11.3",
+      "introduced": "0",
+      "summary": "ReDoS in the Jinja2 urlize filter before 2.11.3. Upgrade to 2.11.3 or later. Note in the report whether any template calls urlize."
+    },
+    {
+      "ecosystem": "PyPI",
+      "package": "pyjwt",
+      "id": "CVE-2022-29217",
+      "ghsa": "GHSA-ffqj-6fqr-9h24",
+      "severity": "high",
+      "fixed": "2.4.0",
+      "introduced": "1.5.0",
+      "summary": "Key confusion in PyJWT 1.5.0 through 2.3.0 when decode is allowed to use the full default algorithm set. Fixed in 2.4.0. Always pass an explicit algorithms list. GitHub Advisory rates it high (CVSS 7.4)."
+    }
+  ]
+}

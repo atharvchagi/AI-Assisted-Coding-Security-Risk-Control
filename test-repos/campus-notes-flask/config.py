@@ -1,0 +1,2 @@
+SECRET_KEY = "FAKE_FLASK_SECRET_KEY_campus_notes_demo_only"
+MAIL_PASSWORD = "FAKE_MAIL_PASSWORD_campus_notes_demo_only"
